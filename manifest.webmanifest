@@ -1,1 +1,1 @@
-{"name": "Moja półka", "short_name": "Moja półka", "lang": "pl", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#120d0c", "theme_color": "#120d0c", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
+{"name": "Moja półka", "short_name": "Moja półka", "lang": "pl", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#120d0c", "theme_color": "#120d0c", "icons": [{"src": "ikona.png", "sizes": "512x512", "type": "image/png"}]}
