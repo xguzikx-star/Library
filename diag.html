@@ -1,0 +1,6 @@
+<!doctype html><meta charset=utf-8><pre id=o></pre><script>
+const o=document.getElementById('o'),log=t=>o.textContent+=t+'\n';
+const U=i=>['https://www.wikidata.org/w/api.php?format=json&formatversion=2&origin=*&action=wbgetentities&ids=Q219124|Q130232&props=labels&languages=pl|en&x='+i,'https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&origin=*&prop=pageimages&piprop=thumbnail&pithumbsize=330&pilicense=any&titles=Get%20Out&x='+i,'https://www.wikidata.org/w/api.php?format=json&formatversion=2&origin=*&action=wbgetentities&ids=Q15070575|Q26698156|Q216006|Q159638|Q651196|Q1388653|Q461540&props=labels|claims|sitelinks&languages=pl|en&x='+i][i%3];
+async function run(n,h,gap){log('--- '+n);for(let i=0;i<9;i++){const t=performance.now();try{const r=await fetch(U(i),{headers:h});const b=await r.text();log(i+' '+r.status+' '+b.length+' '+Math.round(performance.now()-t)+'ms ra='+r.headers.get('retry-after')+(r.ok?'':' '+b.slice(0,150)))}catch(e){log(i+' ERR '+e.message+' '+Math.round(performance.now()-t)+'ms')}await new Promise(r=>setTimeout(r,gap))}}
+(async()=>{await run('zwykle',{},0);await run('Api-User-Agent',{'Api-User-Agent':'MojaPolka/1.0 (https://xguzikx-star.github.io/Library/)'},0);await run('przerwa 1500',{},1500);log('KONIEC')})()
+</script>
